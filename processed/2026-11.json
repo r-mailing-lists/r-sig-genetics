@@ -206,6 +206,23 @@
       "thread_depth": 0,
       "month": "2026-11",
       "source_url": "https://stat.ethz.ch/pipermail/r-sig-genetics/2026-November/000604.html"
+    },
+    {
+      "id": "msg-ad93afb2264f",
+      "message_id": "<pyU56nvKQeekw6HG1KTupA@geopod-ismtpd-2>",
+      "from_name": "mzyphur m@iii@g oii i@st@ts@org",
+      "from_email_hash": "252b54e096b1cc2b7cae76e00ed703f3596525227cfc47687b655cf5c7e64f69",
+      "date": "2026-11-30T15:01:11Z",
+      "subject": "[R-sig-genetics] Meta-Analysis for Genetic Research - livestream seminar",
+      "subject_clean": "Meta-Analysis for Genetic Research - livestream seminar",
+      "in_reply_to": null,
+      "references": [],
+      "body_plain": "Hello R-SIG-GENETICS members\n\nA reminder - Combining findings across studies can inform how genetic researchers assess evidence. Practical Meta-Analysis for Beginners is a 2-day seminar livestreaming December 1 and 3 with Centre for Applied Statistics Courses (CASC) (University College London). Meta-analysis methods help researchers synthesize results across genetic studies and interpret differences between estimates. Participants learn to extract relevant data from articles and consider publication bias. The optional R component connects the statistical principles to analysis of real-world datasets.\n\nDetails and registration: https://instats.org/seminar/practical-meta-analysis-for-beginners-2\nPlease circulate this reminder if it is relevant to colleagues or students.\n\n\nBest wishes\n\nMichael Zyphur\nDirector and Co-founder\nInstats | instats.org | instats.ai\n\t[[alternative HTML version deleted]]",
+      "body_snippet": "Hello R-SIG-GENETICS members\n\nA reminder - Combining findings across studies can inform how genetic researchers assess evidence. Practical Meta-Analysis for Beginners is a 2-day seminar livestreaming ",
+      "thread_id": "thread-ad93afb2264f",
+      "thread_depth": 0,
+      "month": "2026-11",
+      "source_url": "https://stat.ethz.ch/pipermail/r-sig-genetics/2026-November/000605.html"
     }
   ],
   "threads": [
@@ -340,6 +357,17 @@
       "started": "2026-11-26T15:07:04Z",
       "last_reply": "2026-11-26T15:07:04Z",
       "root_message_id": "msg-ee4183488fc2"
+    },
+    {
+      "id": "thread-ad93afb2264f",
+      "subject": "Meta-Analysis for Genetic Research - livestream seminar",
+      "message_count": 1,
+      "participants": [
+        "mzyphur m@iii@g oii i@st@ts@org"
+      ],
+      "started": "2026-11-30T15:01:11Z",
+      "last_reply": "2026-11-30T15:01:11Z",
+      "root_message_id": "msg-ad93afb2264f"
     }
   ]
 }
