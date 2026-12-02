@@ -19,6 +19,23 @@
       "thread_depth": 0,
       "month": "2026-12",
       "source_url": "https://stat.ethz.ch/pipermail/r-sig-genetics/2026-December/000606.html"
+    },
+    {
+      "id": "msg-31aebed6d99b",
+      "message_id": "<1796214919.727111616@webmail.jimdo.com>",
+      "from_name": "i@io m@iii@g oii phys@ii@-courses@org",
+      "from_email_hash": "ca8ae7fca04226cbf7116003b962efbd86b9ffdf6a68e1a8cee80f656f89cb9c",
+      "date": "2026-12-02T12:35:19Z",
+      "subject": "[R-sig-genetics] RAD-seq Data Analysis course",
+      "subject_clean": "RAD-seq Data Analysis course",
+      "in_reply_to": null,
+      "references": [],
+      "body_plain": "Dear all,\nAre you working with RAD-seq, ddRAD, GBS or other reduced-representation sequencing data? \n \nJoin our hands-on RAD-seq Data Analysis course and learn how to analyse your data using Stacks!\n \n\n 7?11 December 2026 - Online | 2:00?7:00 PM (Berlin time)\n \nWe will cover:\n\nQuality control and data preprocessing.\n\nDe novo and reference-based loci assembly.\n\nInformative genetic marker identification.\n\nApplications in population genetics, phylogenetics and genome-wide association studies.\n\nPractical data analysis workflows through hands-on exercises.\n \nFor more information, please visit: [ https://www.physalia-courses.org/courses-workshops/course16/ ]( https://www.physalia-courses.org/courses-workshops/course16/ ) \n \n \nBest regards,\nCarlo\n\n--------------------\n\nCarlo Pecoraro, Ph.D\n\n\nPhysalia-courses DIRECTOR\n\ninfo at physalia-courses.org\n\nmobile: +49 17645230846\n\n[ Bluesky ]( https://bsky.app/profile/physaliacourses.bsky.social ) [ Linkedin ]( https://www.linkedin.com/in/physalia-courses-a64418127/ )\n\n\n\n\t[[alternative HTML version deleted]]",
+      "body_snippet": "Dear all,\nAre you working with RAD-seq, ddRAD, GBS or other reduced-representation sequencing data? \n \nJoin our hands-on RAD-seq Data Analysis course and learn how to analyse your data using Stacks!\n ",
+      "thread_id": "thread-31aebed6d99b",
+      "thread_depth": 0,
+      "month": "2026-12",
+      "source_url": "https://stat.ethz.ch/pipermail/r-sig-genetics/2026-December/000607.html"
     }
   ],
   "threads": [
@@ -32,6 +49,17 @@
       "started": "2026-12-01T15:06:21Z",
       "last_reply": "2026-12-01T15:06:21Z",
       "root_message_id": "msg-0b7a353f9d6f"
+    },
+    {
+      "id": "thread-31aebed6d99b",
+      "subject": "RAD-seq Data Analysis course",
+      "message_count": 1,
+      "participants": [
+        "i@io m@iii@g oii phys@ii@-courses@org"
+      ],
+      "started": "2026-12-02T12:35:19Z",
+      "last_reply": "2026-12-02T12:35:19Z",
+      "root_message_id": "msg-31aebed6d99b"
     }
   ]
 }
