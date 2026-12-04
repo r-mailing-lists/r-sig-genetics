@@ -36,6 +36,23 @@
       "thread_depth": 0,
       "month": "2026-12",
       "source_url": "https://stat.ethz.ch/pipermail/r-sig-genetics/2026-December/000607.html"
+    },
+    {
+      "id": "msg-7473d737bdb1",
+      "message_id": "<3iL-55pOS3m5aTrVj1WPwg@geopod-ismtpd-8>",
+      "from_name": "mzyphur m@iii@g oii i@st@ts@org",
+      "from_email_hash": "252b54e096b1cc2b7cae76e00ed703f3596525227cfc47687b655cf5c7e64f69",
+      "date": "2026-12-03T15:10:58Z",
+      "subject": "[R-sig-genetics] Token Budgets for Genetic Research - livestream seminar",
+      "subject_clean": "Token Budgets for Genetic Research - livestream seminar",
+      "in_reply_to": null,
+      "references": [],
+      "body_plain": "Hello R-SIG-GENETICS members\n\nA reminder - Choosing how to access an AI model can affect the cost of research tools. Managing AI Agent Costs and Token Budgets is a seminar livestreaming December 7 with Peter Gruber (USI Universit? della Svizzera Italiana). Compare model capabilities and pricing to make informed choices for AI-assisted research software development. Researchers analyzing genetic data in R can use token counts and provider dashboards to examine spending on individual tasks. Context hygiene can also help limit unnecessary input in an agent workflow.\n\nDetails and registration: https://instats.org/seminar/managing-ai-agent-costs-and-token-budget\nThe seminar page includes the full schedule and registration details.\n\n\nBest wishes\n\nMichael Zyphur\nDirector and Co-founder\nInstats | instats.org | instats.ai\n\t[[alternative HTML version deleted]]",
+      "body_snippet": "Hello R-SIG-GENETICS members\n\nA reminder - Choosing how to access an AI model can affect the cost of research tools. Managing AI Agent Costs and Token Budgets is a seminar livestreaming December 7 wit",
+      "thread_id": "thread-7473d737bdb1",
+      "thread_depth": 0,
+      "month": "2026-12",
+      "source_url": "https://stat.ethz.ch/pipermail/r-sig-genetics/2026-December/000608.html"
     }
   ],
   "threads": [
@@ -60,6 +77,17 @@
       "started": "2026-12-02T12:35:19Z",
       "last_reply": "2026-12-02T12:35:19Z",
       "root_message_id": "msg-31aebed6d99b"
+    },
+    {
+      "id": "thread-7473d737bdb1",
+      "subject": "Token Budgets for Genetic Research - livestream seminar",
+      "message_count": 1,
+      "participants": [
+        "mzyphur m@iii@g oii i@st@ts@org"
+      ],
+      "started": "2026-12-03T15:10:58Z",
+      "last_reply": "2026-12-03T15:10:58Z",
+      "root_message_id": "msg-7473d737bdb1"
     }
   ]
 }
