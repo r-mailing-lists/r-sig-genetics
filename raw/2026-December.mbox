@@ -95,3 +95,26 @@ Instats | instats.org | instats.ai
 	[[alternative HTML version deleted]]
 
 
+From mzyphur m@iii@g oii i@st@ts@org  Mon Dec  7 16:01:15 2026
+From: mzyphur m@iii@g oii i@st@ts@org (mzyphur m@iii@g oii i@st@ts@org)
+Date: Mon, 07 Dec 2026 15:01:15 +0000 (UTC)
+Subject: [R-sig-genetics] Instrumental Variables for Genetic Research -
+ livestream seminar
+Message-ID: <hiQbLHAhT2CpvUTxsr67_g@geopod-ismtpd-canary-0>
+
+Hello R-SIG-GENETICS members
+
+A reminder - Causal interpretation depends on assumptions that deserve scrutiny alongside statistical results. Instrumental Variables for Causal Inference is a 2-day seminar livestreaming December 7 and 10 with Luke Keele (Perelman School of Medicine, University of Pennsylvania). Instrumental-variable methods can support causal analysis of exposures when a suitable instrument is available. Researchers working with genetic data can use the R examples to examine the logic of two-stage least squares and consider the consequences of weak instruments. Exercises provide practice interpreting estimates alongside diagnostic evidence.
+
+Details and registration: https://instats.org/seminar/instrumental-variables-for-causal-infere
+Please circulate this reminder if it is relevant to colleagues or students.
+
+
+Best wishes
+
+Michael Zyphur
+Director and Co-founder
+Instats | instats.org | instats.ai
+	[[alternative HTML version deleted]]
+
+

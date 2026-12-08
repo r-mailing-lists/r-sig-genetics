@@ -53,6 +53,23 @@
       "thread_depth": 0,
       "month": "2026-12",
       "source_url": "https://stat.ethz.ch/pipermail/r-sig-genetics/2026-December/000608.html"
+    },
+    {
+      "id": "msg-46711988a249",
+      "message_id": "<hiQbLHAhT2CpvUTxsr67_g@geopod-ismtpd-canary-0>",
+      "from_name": "mzyphur m@iii@g oii i@st@ts@org",
+      "from_email_hash": "252b54e096b1cc2b7cae76e00ed703f3596525227cfc47687b655cf5c7e64f69",
+      "date": "2026-12-07T15:01:15Z",
+      "subject": "[R-sig-genetics] Instrumental Variables for Genetic Research - livestream seminar",
+      "subject_clean": "Instrumental Variables for Genetic Research - livestream seminar",
+      "in_reply_to": null,
+      "references": [],
+      "body_plain": "Hello R-SIG-GENETICS members\n\nA reminder - Causal interpretation depends on assumptions that deserve scrutiny alongside statistical results. Instrumental Variables for Causal Inference is a 2-day seminar livestreaming December 7 and 10 with Luke Keele (Perelman School of Medicine, University of Pennsylvania). Instrumental-variable methods can support causal analysis of exposures when a suitable instrument is available. Researchers working with genetic data can use the R examples to examine the logic of two-stage least squares and consider the consequences of weak instruments. Exercises provide practice interpreting estimates alongside diagnostic evidence.\n\nDetails and registration: https://instats.org/seminar/instrumental-variables-for-causal-infere\nPlease circulate this reminder if it is relevant to colleagues or students.\n\n\nBest wishes\n\nMichael Zyphur\nDirector and Co-founder\nInstats | instats.org | instats.ai\n\t[[alternative HTML version deleted]]",
+      "body_snippet": "Hello R-SIG-GENETICS members\n\nA reminder - Causal interpretation depends on assumptions that deserve scrutiny alongside statistical results. Instrumental Variables for Causal Inference is a 2-day semi",
+      "thread_id": "thread-46711988a249",
+      "thread_depth": 0,
+      "month": "2026-12",
+      "source_url": "https://stat.ethz.ch/pipermail/r-sig-genetics/2026-December/000609.html"
     }
   ],
   "threads": [
@@ -88,6 +105,17 @@
       "started": "2026-12-03T15:10:58Z",
       "last_reply": "2026-12-03T15:10:58Z",
       "root_message_id": "msg-7473d737bdb1"
+    },
+    {
+      "id": "thread-46711988a249",
+      "subject": "Instrumental Variables for Genetic Research - livestream seminar",
+      "message_count": 1,
+      "participants": [
+        "mzyphur m@iii@g oii i@st@ts@org"
+      ],
+      "started": "2026-12-07T15:01:15Z",
+      "last_reply": "2026-12-07T15:01:15Z",
+      "root_message_id": "msg-46711988a249"
     }
   ]
 }
