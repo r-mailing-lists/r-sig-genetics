@@ -70,6 +70,23 @@
       "thread_depth": 0,
       "month": "2026-12",
       "source_url": "https://stat.ethz.ch/pipermail/r-sig-genetics/2026-December/000609.html"
+    },
+    {
+      "id": "msg-a2ae09e63d37",
+      "message_id": "<QsxEHgRvTxe9X5ZEzBK07A@geopod-ismtpd-canary-0>",
+      "from_name": "mzyphur m@iii@g oii i@st@ts@org",
+      "from_email_hash": "252b54e096b1cc2b7cae76e00ed703f3596525227cfc47687b655cf5c7e64f69",
+      "date": "2026-12-08T15:07:24Z",
+      "subject": "[R-sig-genetics] AI analysis for genetic data - livestream seminar",
+      "subject_clean": "AI analysis for genetic data - livestream seminar",
+      "in_reply_to": null,
+      "references": [],
+      "body_plain": "Hello R-SIG-GENETICS members\n\nA reminder - Genetic research benefits from clear records of analytical choices and their consequences. AI for Data Analysis is a seminar livestreaming December 8 with Michael Zyphur (Instats | instats.org). AI-assisted R coding offers genetic data analysts a way to develop and debug reproducible analysis scripts. The material covers specifications, verification with known-answer tests and independent recalculation. Participants also consider how to protect original data and document revisions to their analyses.\n\nDetails and registration: https://instats.org/seminar/ai-for-data-analysis\nFurther information is available on the seminar page.\n\n\nBest wishes\n\nMichael Zyphur\nDirector and Co-founder\nInstats | instats.org | instats.ai\n\t[[alternative HTML version deleted]]",
+      "body_snippet": "Hello R-SIG-GENETICS members\n\nA reminder - Genetic research benefits from clear records of analytical choices and their consequences. AI for Data Analysis is a seminar livestreaming December 8 with Mi",
+      "thread_id": "thread-a2ae09e63d37",
+      "thread_depth": 0,
+      "month": "2026-12",
+      "source_url": "https://stat.ethz.ch/pipermail/r-sig-genetics/2026-December/000610.html"
     }
   ],
   "threads": [
@@ -116,6 +133,17 @@
       "started": "2026-12-07T15:01:15Z",
       "last_reply": "2026-12-07T15:01:15Z",
       "root_message_id": "msg-46711988a249"
+    },
+    {
+      "id": "thread-a2ae09e63d37",
+      "subject": "AI analysis for genetic data - livestream seminar",
+      "message_count": 1,
+      "participants": [
+        "mzyphur m@iii@g oii i@st@ts@org"
+      ],
+      "started": "2026-12-08T15:07:24Z",
+      "last_reply": "2026-12-08T15:07:24Z",
+      "root_message_id": "msg-a2ae09e63d37"
     }
   ]
 }
