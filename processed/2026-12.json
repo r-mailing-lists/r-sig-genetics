@@ -104,6 +104,23 @@
       "thread_depth": 0,
       "month": "2026-12",
       "source_url": "https://stat.ethz.ch/pipermail/r-sig-genetics/2026-December/000611.html"
+    },
+    {
+      "id": "msg-1af9d630a2fa",
+      "message_id": "<BiYMkml2TzWDH7crxN34-A@geopod-ismtpd-6>",
+      "from_name": "mzyphur m@iii@g oii i@st@ts@org",
+      "from_email_hash": "252b54e096b1cc2b7cae76e00ed703f3596525227cfc47687b655cf5c7e64f69",
+      "date": "2026-12-14T15:04:34Z",
+      "subject": "[R-sig-genetics] Structural Equation Modeling in Genetics - livestream seminar",
+      "subject_clean": "Structural Equation Modeling in Genetics - livestream seminar",
+      "in_reply_to": null,
+      "references": [],
+      "body_plain": "Hello R-SIG-GENETICS members\n\nA reminder - Genetic data analyses can raise measurement questions that call for explicit theoretical models. Introduction to CFA and Structural Equation Modeling is a 2-day seminar livestreaming December 17?18 with Vikas Agrawal (Davis College of Business & Technology, Jacksonville University). Structural equation modeling can help genetics researchers examine relationships among latent constructs while accounting for measurement error. Exercises in R and lavaan cover factor loadings and residual variances as well as structural regression. Participants learn to distinguish statistical mediation from a causal claim when interpreting indirect effects.\n\nDetails and registration: https://instats.org/seminar/introduction-to-cfa-and-structural-equat\nFurther information is available on the seminar page.\n\n\nBest wishes\n\nMichael Zyphur\nDirector and Co-founder\nInstats | instats.org | instats.ai\n\t[[alternative HTML version deleted]]",
+      "body_snippet": "Hello R-SIG-GENETICS members\n\nA reminder - Genetic data analyses can raise measurement questions that call for explicit theoretical models. Introduction to CFA and Structural Equation Modeling is a 2-",
+      "thread_id": "thread-1af9d630a2fa",
+      "thread_depth": 0,
+      "month": "2026-12",
+      "source_url": "https://stat.ethz.ch/pipermail/r-sig-genetics/2026-December/000612.html"
     }
   ],
   "threads": [
@@ -172,6 +189,17 @@
       "started": "2026-12-10T15:12:05Z",
       "last_reply": "2026-12-10T15:12:05Z",
       "root_message_id": "msg-ad219ad39771"
+    },
+    {
+      "id": "thread-1af9d630a2fa",
+      "subject": "Structural Equation Modeling in Genetics - livestream seminar",
+      "message_count": 1,
+      "participants": [
+        "mzyphur m@iii@g oii i@st@ts@org"
+      ],
+      "started": "2026-12-14T15:04:34Z",
+      "last_reply": "2026-12-14T15:04:34Z",
+      "root_message_id": "msg-1af9d630a2fa"
     }
   ]
 }
