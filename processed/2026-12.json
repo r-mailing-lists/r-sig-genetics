@@ -121,6 +121,23 @@
       "thread_depth": 0,
       "month": "2026-12",
       "source_url": "https://stat.ethz.ch/pipermail/r-sig-genetics/2026-December/000612.html"
+    },
+    {
+      "id": "msg-7a2eac440630",
+      "message_id": "<JgS-0iZpSFO0bPtu2VewAA@geopod-ismtpd-7>",
+      "from_name": "mzyphur m@iii@g oii i@st@ts@org",
+      "from_email_hash": "252b54e096b1cc2b7cae76e00ed703f3596525227cfc47687b655cf5c7e64f69",
+      "date": "2026-12-16T15:04:40Z",
+      "subject": "[R-sig-genetics] Causal Machine Learning and Effect Variation - livestream seminar",
+      "subject_clean": "Causal Machine Learning and Effect Variation - livestream seminar",
+      "in_reply_to": null,
+      "references": [],
+      "body_plain": "Hello R-SIG-GENETICS members\n\nUnderstanding variation in intervention effects requires care in both study design and interpretation. Causal Machine Learning and Treatment Effects is a seminar livestreaming January 12, led by Giovanni Cerulli (National Research Council of Italy (CNR)). Causal machine learning offers methods for studying how treatment effects vary across groups in health research. Researchers working with genetic data can consider potential effect modifiers while assessing overlap and the assumptions needed for causal identification. Exercises use Stata to compare approaches and summarize estimated treatment effects, with attention to uncertainty and the limits of individual predictions.\n\nDetails and registration: https://instats.org/seminar/causal-machine-learning-and-treatment-ef\nPlease circulate this information if it is relevant to colleagues or students.\n\n\nBest wishes\n\nMichael Zyphur\nDirector and Co-founder\nInstats | instats.org | instats.ai\n\t[[alternative HTML version deleted]]",
+      "body_snippet": "Hello R-SIG-GENETICS members\n\nUnderstanding variation in intervention effects requires care in both study design and interpretation. Causal Machine Learning and Treatment Effects is a seminar livestre",
+      "thread_id": "thread-7a2eac440630",
+      "thread_depth": 0,
+      "month": "2026-12",
+      "source_url": "https://stat.ethz.ch/pipermail/r-sig-genetics/2026-December/000613.html"
     }
   ],
   "threads": [
@@ -200,6 +217,17 @@
       "started": "2026-12-14T15:04:34Z",
       "last_reply": "2026-12-14T15:04:34Z",
       "root_message_id": "msg-1af9d630a2fa"
+    },
+    {
+      "id": "thread-7a2eac440630",
+      "subject": "Causal Machine Learning and Effect Variation - livestream seminar",
+      "message_count": 1,
+      "participants": [
+        "mzyphur m@iii@g oii i@st@ts@org"
+      ],
+      "started": "2026-12-16T15:04:40Z",
+      "last_reply": "2026-12-16T15:04:40Z",
+      "root_message_id": "msg-7a2eac440630"
     }
   ]
 }
