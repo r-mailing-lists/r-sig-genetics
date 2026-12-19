@@ -138,6 +138,23 @@
       "thread_depth": 0,
       "month": "2026-12",
       "source_url": "https://stat.ethz.ch/pipermail/r-sig-genetics/2026-December/000613.html"
+    },
+    {
+      "id": "msg-e2d3efc8e8af",
+      "message_id": "<EsYHR_B7QPOF5AhTcLNL1Q@geopod-ismtpd-8>",
+      "from_name": "mzyphur m@iii@g oii i@st@ts@org",
+      "from_email_hash": "252b54e096b1cc2b7cae76e00ed703f3596525227cfc47687b655cf5c7e64f69",
+      "date": "2026-12-18T15:04:42Z",
+      "subject": "[R-sig-genetics] Computational Process Models in R - livestream seminar",
+      "subject_clean": "Computational Process Models in R - livestream seminar",
+      "in_reply_to": null,
+      "references": [],
+      "body_plain": "Hello R-SIG-GENETICS members\n\nExplicit assumptions can give researchers a basis for examining the implications of their theories. Developing Computational Process Theories is a 2-day seminar livestreaming January 12 and 21, led by Goran Kuljanin (Department of Management and Entrepreneurship, DePaul University). Computational process models use explicit rules and simulations to examine how phenomena change over time. Researchers analyzing genetic data in R can apply these techniques to formulate and explore process hypotheses. The material covers model development in R and Positron, along with virtual experiments and interpretation of simulated results.\n\nDetails and registration: https://instats.org/seminar/developing-computational-process-theorie\nPlease circulate this information if it is relevant to colleagues or students.\n\n\nBest wishes\n\nMichael Zyphur\nDirector and Co-founder\nInstats | instats.org | instats.ai\n\t[[alternative HTML version deleted]]",
+      "body_snippet": "Hello R-SIG-GENETICS members\n\nExplicit assumptions can give researchers a basis for examining the implications of their theories. Developing Computational Process Theories is a 2-day seminar livestrea",
+      "thread_id": "thread-e2d3efc8e8af",
+      "thread_depth": 0,
+      "month": "2026-12",
+      "source_url": "https://stat.ethz.ch/pipermail/r-sig-genetics/2026-December/000614.html"
     }
   ],
   "threads": [
@@ -228,6 +245,17 @@
       "started": "2026-12-16T15:04:40Z",
       "last_reply": "2026-12-16T15:04:40Z",
       "root_message_id": "msg-7a2eac440630"
+    },
+    {
+      "id": "thread-e2d3efc8e8af",
+      "subject": "Computational Process Models in R - livestream seminar",
+      "message_count": 1,
+      "participants": [
+        "mzyphur m@iii@g oii i@st@ts@org"
+      ],
+      "started": "2026-12-18T15:04:42Z",
+      "last_reply": "2026-12-18T15:04:42Z",
+      "root_message_id": "msg-e2d3efc8e8af"
     }
   ]
 }
