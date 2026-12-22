@@ -155,6 +155,23 @@
       "thread_depth": 0,
       "month": "2026-12",
       "source_url": "https://stat.ethz.ch/pipermail/r-sig-genetics/2026-December/000614.html"
+    },
+    {
+      "id": "msg-d84092f3e9c8",
+      "message_id": "<myUra5iOSEuHrDAXbX_zGw@geopod-ismtpd-6>",
+      "from_name": "mzyphur m@iii@g oii i@st@ts@org",
+      "from_email_hash": "252b54e096b1cc2b7cae76e00ed703f3596525227cfc47687b655cf5c7e64f69",
+      "date": "2026-12-21T15:05:37Z",
+      "subject": "[R-sig-genetics] Confounder Selection in Genetic Research - livestream seminar",
+      "subject_clean": "Confounder Selection in Genetic Research - livestream seminar",
+      "in_reply_to": null,
+      "references": [],
+      "body_plain": "Hello R-SIG-GENETICS members\n\nCausal questions in genetic research call for careful decisions about measured covariates. Confounder Selection via Iterative Graph Expansion is a seminar livestreaming January 13, led by Richard Guo (University of Michigan). Select covariates for causal effect estimation using local knowledge to expand a partial causal graph. Researchers analysing genetic data can use this approach to assess whether an adjustment set is sufficient under stated assumptions. Worked examples distinguish unresolved confounding from cases where no sufficient set exists.\n\nDetails and registration: https://instats.org/seminar/confounder-selection-via-iterative-graph\nPlease circulate this information if it is relevant to colleagues or students.\n\n\nBest wishes\n\nMichael Zyphur\nDirector and Co-founder\nInstats | instats.org | instats.ai\n\t[[alternative HTML version deleted]]",
+      "body_snippet": "Hello R-SIG-GENETICS members\n\nCausal questions in genetic research call for careful decisions about measured covariates. Confounder Selection via Iterative Graph Expansion is a seminar livestreaming J",
+      "thread_id": "thread-d84092f3e9c8",
+      "thread_depth": 0,
+      "month": "2026-12",
+      "source_url": "https://stat.ethz.ch/pipermail/r-sig-genetics/2026-December/000615.html"
     }
   ],
   "threads": [
@@ -256,6 +273,17 @@
       "started": "2026-12-18T15:04:42Z",
       "last_reply": "2026-12-18T15:04:42Z",
       "root_message_id": "msg-e2d3efc8e8af"
+    },
+    {
+      "id": "thread-d84092f3e9c8",
+      "subject": "Confounder Selection in Genetic Research - livestream seminar",
+      "message_count": 1,
+      "participants": [
+        "mzyphur m@iii@g oii i@st@ts@org"
+      ],
+      "started": "2026-12-21T15:05:37Z",
+      "last_reply": "2026-12-21T15:05:37Z",
+      "root_message_id": "msg-d84092f3e9c8"
     }
   ]
 }

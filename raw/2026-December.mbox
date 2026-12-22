@@ -232,3 +232,26 @@ Instats | instats.org | instats.ai
 	[[alternative HTML version deleted]]
 
 
+From mzyphur m@iii@g oii i@st@ts@org  Mon Dec 21 16:05:37 2026
+From: mzyphur m@iii@g oii i@st@ts@org (mzyphur m@iii@g oii i@st@ts@org)
+Date: Mon, 21 Dec 2026 15:05:37 +0000 (UTC)
+Subject: [R-sig-genetics] Confounder Selection in Genetic Research -
+ livestream seminar
+Message-ID: <myUra5iOSEuHrDAXbX_zGw@geopod-ismtpd-6>
+
+Hello R-SIG-GENETICS members
+
+Causal questions in genetic research call for careful decisions about measured covariates. Confounder Selection via Iterative Graph Expansion is a seminar livestreaming January 13, led by Richard Guo (University of Michigan). Select covariates for causal effect estimation using local knowledge to expand a partial causal graph. Researchers analysing genetic data can use this approach to assess whether an adjustment set is sufficient under stated assumptions. Worked examples distinguish unresolved confounding from cases where no sufficient set exists.
+
+Details and registration: https://instats.org/seminar/confounder-selection-via-iterative-graph
+Please circulate this information if it is relevant to colleagues or students.
+
+
+Best wishes
+
+Michael Zyphur
+Director and Co-founder
+Instats | instats.org | instats.ai
+	[[alternative HTML version deleted]]
+
+
