@@ -172,6 +172,23 @@
       "thread_depth": 0,
       "month": "2026-12",
       "source_url": "https://stat.ethz.ch/pipermail/r-sig-genetics/2026-December/000615.html"
+    },
+    {
+      "id": "msg-7d005b26a7cf",
+      "message_id": "<43nub7DkQ7Gz0tbu2XyBYw@geopod-ismtpd-8>",
+      "from_name": "mzyphur m@iii@g oii i@st@ts@org",
+      "from_email_hash": "252b54e096b1cc2b7cae76e00ed703f3596525227cfc47687b655cf5c7e64f69",
+      "date": "2026-12-24T15:00:40Z",
+      "subject": "[R-sig-genetics] Meta-Analysis with R and AI - livestream seminar",
+      "subject_clean": "Meta-Analysis with R and AI - livestream seminar",
+      "in_reply_to": null,
+      "references": [],
+      "body_plain": "Hello R-SIG-GENETICS members\n\nCombining findings across genetic studies calls for careful attention to comparable outcomes. AI for Meta-Analysis is a seminar livestreaming January 13, led by Michael Zyphur (Instats | instats.org). AI-assisted coding and checked R calculations can support researchers synthesising genetic studies. Participants examine effect-size estimation and compare generated code with reference calculations. They also assess heterogeneity and the sensitivity of conclusions to coding decisions.\n\nDetails and registration: https://instats.org/seminar/ai-for-meta-analysis\nFurther information is available on the seminar page.\n\n\nBest wishes\n\nMichael Zyphur\nDirector and Co-founder\nInstats | instats.org | instats.ai\n\t[[alternative HTML version deleted]]",
+      "body_snippet": "Hello R-SIG-GENETICS members\n\nCombining findings across genetic studies calls for careful attention to comparable outcomes. AI for Meta-Analysis is a seminar livestreaming January 13, led by Michael Z",
+      "thread_id": "thread-7d005b26a7cf",
+      "thread_depth": 0,
+      "month": "2026-12",
+      "source_url": "https://stat.ethz.ch/pipermail/r-sig-genetics/2026-December/000616.html"
     }
   ],
   "threads": [
@@ -284,6 +301,17 @@
       "started": "2026-12-21T15:05:37Z",
       "last_reply": "2026-12-21T15:05:37Z",
       "root_message_id": "msg-d84092f3e9c8"
+    },
+    {
+      "id": "thread-7d005b26a7cf",
+      "subject": "Meta-Analysis with R and AI - livestream seminar",
+      "message_count": 1,
+      "participants": [
+        "mzyphur m@iii@g oii i@st@ts@org"
+      ],
+      "started": "2026-12-24T15:00:40Z",
+      "last_reply": "2026-12-24T15:00:40Z",
+      "root_message_id": "msg-7d005b26a7cf"
     }
   ]
 }
