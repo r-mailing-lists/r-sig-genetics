@@ -189,6 +189,23 @@
       "thread_depth": 0,
       "month": "2026-12",
       "source_url": "https://stat.ethz.ch/pipermail/r-sig-genetics/2026-December/000616.html"
+    },
+    {
+      "id": "msg-27c08310ab99",
+      "message_id": "<h555FKsuRsKLoo7Pr_kevg@geopod-ismtpd-8>",
+      "from_name": "mzyphur m@iii@g oii i@st@ts@org",
+      "from_email_hash": "252b54e096b1cc2b7cae76e00ed703f3596525227cfc47687b655cf5c7e64f69",
+      "date": "2026-12-28T15:00:39Z",
+      "subject": "[R-sig-genetics] Exploratory Analysis for genetic data - livestream seminar",
+      "subject_clean": "Exploratory Analysis for genetic data - livestream seminar",
+      "in_reply_to": null,
+      "references": [],
+      "body_plain": "Hello R-SIG-GENETICS members\n\nGenetic datasets can contain many variables whose relationships are difficult to inspect directly. Exploratory Analysis of Complex Datasets is a seminar livestreaming January 14, led by Nikolay Oskolkov (Lund University). Dimensionality reduction and clustering provide ways to explore patterns in high-dimensional genetic data. Participants practice PCA and methods such as UMAP in R and Python. The material also covers clustering approaches that can be applied to investigate groupings in genetic datasets.\n\nDetails and registration: https://instats.org/seminar/exploratory-analysis-of-complex-datasets-6\nPlease circulate this information if it is relevant to colleagues or students.\n\n\nBest wishes\n\nMichael Zyphur\nDirector and Co-founder\nInstats | instats.org | instats.ai\n\t[[alternative HTML version deleted]]",
+      "body_snippet": "Hello R-SIG-GENETICS members\n\nGenetic datasets can contain many variables whose relationships are difficult to inspect directly. Exploratory Analysis of Complex Datasets is a seminar livestreaming Jan",
+      "thread_id": "thread-27c08310ab99",
+      "thread_depth": 0,
+      "month": "2026-12",
+      "source_url": "https://stat.ethz.ch/pipermail/r-sig-genetics/2026-December/000617.html"
     }
   ],
   "threads": [
@@ -312,6 +329,17 @@
       "started": "2026-12-24T15:00:40Z",
       "last_reply": "2026-12-24T15:00:40Z",
       "root_message_id": "msg-7d005b26a7cf"
+    },
+    {
+      "id": "thread-27c08310ab99",
+      "subject": "Exploratory Analysis for genetic data - livestream seminar",
+      "message_count": 1,
+      "participants": [
+        "mzyphur m@iii@g oii i@st@ts@org"
+      ],
+      "started": "2026-12-28T15:00:39Z",
+      "last_reply": "2026-12-28T15:00:39Z",
+      "root_message_id": "msg-27c08310ab99"
     }
   ]
 }
