@@ -206,6 +206,23 @@
       "thread_depth": 0,
       "month": "2026-12",
       "source_url": "https://stat.ethz.ch/pipermail/r-sig-genetics/2026-December/000617.html"
+    },
+    {
+      "id": "msg-58e5712a2db2",
+      "message_id": "<OvzBLEu7StmfUlqLYE4F8Q@geopod-ismtpd-5>",
+      "from_name": "mzyphur m@iii@g oii i@st@ts@org",
+      "from_email_hash": "252b54e096b1cc2b7cae76e00ed703f3596525227cfc47687b655cf5c7e64f69",
+      "date": "2026-12-30T15:02:20Z",
+      "subject": "[R-sig-genetics] Causal learning and effect modifiers - livestream seminar",
+      "subject_clean": "Causal learning and effect modifiers - livestream seminar",
+      "in_reply_to": null,
+      "references": [],
+      "body_plain": "Hello R-SIG-GENETICS members\n\nA reminder - Instats is hosting a seminar on methods for studying variation in treatment effects. Causal Machine Learning and Treatment Effects is a seminar livestreaming January 12 with Giovanni Cerulli (National Research Council of Italy (CNR)). The course examines effect modifiers and conditional average treatment effects within the potential-outcomes framework. Its practical analyses use Stata, including exercises on treatment-effect profiles.\n\nDetails and registration: https://instats.org/seminar/causal-machine-learning-and-treatment-ef\nPlease circulate this reminder if it is relevant to colleagues or students.\n\n\nBest wishes\n\nMichael Zyphur\nDirector and Co-founder\nInstats | instats.org | instats.ai\n\t[[alternative HTML version deleted]]",
+      "body_snippet": "Hello R-SIG-GENETICS members\n\nA reminder - Instats is hosting a seminar on methods for studying variation in treatment effects. Causal Machine Learning and Treatment Effects is a seminar livestreaming",
+      "thread_id": "thread-58e5712a2db2",
+      "thread_depth": 0,
+      "month": "2026-12",
+      "source_url": "https://stat.ethz.ch/pipermail/r-sig-genetics/2026-December/000618.html"
     }
   ],
   "threads": [
@@ -340,6 +357,17 @@
       "started": "2026-12-28T15:00:39Z",
       "last_reply": "2026-12-28T15:00:39Z",
       "root_message_id": "msg-27c08310ab99"
+    },
+    {
+      "id": "thread-58e5712a2db2",
+      "subject": "Causal learning and effect modifiers - livestream seminar",
+      "message_count": 1,
+      "participants": [
+        "mzyphur m@iii@g oii i@st@ts@org"
+      ],
+      "started": "2026-12-30T15:02:20Z",
+      "last_reply": "2026-12-30T15:02:20Z",
+      "root_message_id": "msg-58e5712a2db2"
     }
   ]
 }
