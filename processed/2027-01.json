@@ -1,0 +1,37 @@
+{
+  "list": "r-sig-genetics",
+  "description": "",
+  "month": "2027-01",
+  "messages": [
+    {
+      "id": "msg-74f62c0095fa",
+      "message_id": "<elZC3CdlQF6SfgjgVh-ziQ@geopod-ismtpd-6>",
+      "from_name": "mzyphur m@iii@g oii i@st@ts@org",
+      "from_email_hash": "252b54e096b1cc2b7cae76e00ed703f3596525227cfc47687b655cf5c7e64f69",
+      "date": "2027-01-01T15:02:26Z",
+      "subject": "[R-sig-genetics] Computational Process Theories in R - livestream seminar",
+      "subject_clean": "Computational Process Theories in R - livestream seminar",
+      "in_reply_to": null,
+      "references": [],
+      "body_plain": "Hello R-SIG-GENETICS members\n\nA reminder - Instats is offering a seminar that may interest colleagues using R for research. Developing Computational Process Theories is a 2-day seminar livestreaming January 12 and 21 with Goran Kuljanin (Department of Management and Entrepreneurship, DePaul University). The workshop covers functions, loops and conditional statements for expressing process assumptions in R. It also examines virtual experiments and the interpretation of simulated patterns.\n\nDetails and registration: https://instats.org/seminar/developing-computational-process-theorie\nFurther information is available on the seminar page.\n\n\nBest wishes\n\nMichael Zyphur\nDirector and Co-founder\nInstats | instats.org | instats.ai\n\t[[alternative HTML version deleted]]",
+      "body_snippet": "Hello R-SIG-GENETICS members\n\nA reminder - Instats is offering a seminar that may interest colleagues using R for research. Developing Computational Process Theories is a 2-day seminar livestreaming J",
+      "thread_id": "thread-74f62c0095fa",
+      "thread_depth": 0,
+      "month": "2027-01",
+      "source_url": "https://stat.ethz.ch/pipermail/r-sig-genetics/2027-January/000619.html"
+    }
+  ],
+  "threads": [
+    {
+      "id": "thread-74f62c0095fa",
+      "subject": "Computational Process Theories in R - livestream seminar",
+      "message_count": 1,
+      "participants": [
+        "mzyphur m@iii@g oii i@st@ts@org"
+      ],
+      "started": "2027-01-01T15:02:26Z",
+      "last_reply": "2027-01-01T15:02:26Z",
+      "root_message_id": "msg-74f62c0095fa"
+    }
+  ]
+}
